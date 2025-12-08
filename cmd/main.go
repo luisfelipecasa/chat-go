@@ -31,8 +31,8 @@ func main() {
 		})
 	})
 
-	//cria a rota
 	server.POST("/users", UserController.CreateUser)
+	server.POST("/login", UserController.Login)
 
 	server.Run(":8000")
 }
